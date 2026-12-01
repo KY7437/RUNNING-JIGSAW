@@ -18,17 +18,12 @@ st.set_page_config(
 TEACHER_PASSWORD = "1201"
 GROUP_COUNT = 7
 
-DEFAULT_PASSAGE = """On New Year’s Eve, Emily was cleaning her room when she discovered an old notebook under her desk. Inside, she found a list of New Year’s resolutions she had written a year earlier: exercise every morning, read thirty books, and improve her English.
-
-However, she had given up on most of her goals before February. “Why did I fail to keep my promises?” she wondered. She realized that her goals had been too ambitious, and she had expected immediate results.
-
-During dinner, Emily shared her concerns with her older brother. He listened carefully and said, “You don’t have to change your entire life overnight. Why don’t you start with something small?”
-
-His advice inspired her to make a more realistic plan. Instead of exercising every morning, she would take a twenty-minute walk three times a week. Instead of reading thirty books, she would read ten pages a day. She also decided to keep an English diary every weekend.
-
-Emily knew that following her new plan wouldn’t always be easy; there would be challenges, unexpected events, and moments when she wanted to give up. However, she promised herself that she would keep trying, even if she made mistakes.
-
-As the clock struck midnight, Emily opened her notebook and wrote one final sentence: “This year, I don’t have to be perfect. I just have to be better than I was yesterday!”"""
+DEFAULT_PASSAGE = """On New Year's Eve, Emily was cleaning her room when she discovered an old notebook under her desk. It contained three resolutions from the previous year: exercise regularly, read more books, and improve her English.
+Unfortunately, she had given up on most of them before February. “Why do I always fail to achieve my goals?” she wondered.
+During dinner, Emily shared her concerns with her older brother. He listened carefully and said, “Don't expect immediate results. Start with small, achievable goals!”
+Inspired by his advice, Emily opened her notebook and wrote down her new resolutions: “I'm planning to take a twenty-minute walk three times a week. I hoping to improve my English by keeping a diary. I would love to learn how to play the guitar.”
+To stay motivated, Emily decided to create a weekly checklist. She knew it wouldn't always be easy; however, she was determined to keep trying, even if she made mistakes.
+As the clock struck midnight, Emily smiled and wrote one final sentence: “This year, I don't have to be perfect. I just have to be better than I was yesterday!”"""
 
 
 # =====================================
