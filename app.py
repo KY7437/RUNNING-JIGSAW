@@ -18,12 +18,7 @@ st.set_page_config(
 TEACHER_PASSWORD = "1201"
 GROUP_COUNT = 7
 
-DEFAULT_PASSAGE = """On New Year's Eve, Emily was cleaning her room when she discovered an old notebook under her desk. It contained three resolutions from the previous year: exercise regularly, read more books, and improve her English.
-Unfortunately, she had given up on most of them before February. “Why do I always fail to achieve my goals?” she wondered.
-During dinner, Emily shared her concerns with her older brother. He listened carefully and said, “Don't expect immediate results. Start with small, achievable goals!”
-Inspired by his advice, Emily opened her notebook and wrote down her new resolutions: “I'm planning to take a twenty-minute walk three times a week. I hoping to improve my English by keeping a diary. I would love to learn how to play the guitar.”
-To stay motivated, Emily decided to create a weekly checklist. She knew it wouldn't always be easy; however, she was determined to keep trying, even if she made mistakes.
-As the clock struck midnight, Emily smiled and wrote one final sentence: “This year, I don't have to be perfect. I just have to be better than I was yesterday!”"""
+DEFAULT_PASSAGE = """On New Year's Eve, Emily was cleaning her room when she discovered an old notebook under her desk. It contained three resolutions from the previous year: exercise regularly, read more books, and improve her English. Unfortunately, she had given up on most of them before February. “Why do I always fail to achieve my goals?” she wondered. During dinner, Emily shared her concerns with her older brother. He listened carefully and said, “Don't expect immediate results. Start with small, achievable goals!” Inspired by his advice, Emily opened her notebook and wrote down her new resolutions: “I'm planning to take a twenty-minute walk three times a week. I hoping to improve my English by keeping a diary. I would love to learn how to play the guitar.” To stay motivated, Emily decided to create a weekly checklist. She knew it wouldn't always be easy; however, she was determined to keep trying, even if she made mistakes. As the clock struck midnight, Emily smiled and wrote one final sentence: “This year, I don't have to be perfect. I just have to be better than I was yesterday!”"""
 
 
 # =====================================
